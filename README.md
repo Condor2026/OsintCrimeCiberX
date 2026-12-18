@@ -57,6 +57,8 @@ OsintCiberCrimeX forma parte del ecosistema **Nexus**, un conjunto de herramient
 
 OsintCiberCrimeX es un **buscador OSINT potenciado y específico** para **crimen organizado** y **ciberamenazas**. A diferencia de un agregador de feeds (que muestra lo que va llegando) o de un scraper suelto (que extrae sin más), OsintCiberCrimeX:
 
+![Condor](Mod_Cyber.png)
+
 1. **Construye y mantiene su propio índice** a partir de fuentes públicas y scraping pasivo.
 2. **Aplica lógica de consulta específica** del dominio: alias de grupos, variantes de nombres, expansión de términos, scoring de relevancia.
 3. **Clasifica** los resultados con reglas estilo Andrómeda (tipo de ataque, salud 🏥, energía ⚡, IOCs).
