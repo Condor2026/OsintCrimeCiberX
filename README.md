@@ -101,6 +101,8 @@ OsintCiberCrimeX es un **buscador OSINT potenciado y específico** para **crimen
 - Sustituir a un analista humano.
 - Sustituir a las fuentes originales (siempre enlaza a ellas).
 - Ser un radar pasivo: para eso está Nexus.
+  
+![Condor](Graficos.png)
 
 ---
 
